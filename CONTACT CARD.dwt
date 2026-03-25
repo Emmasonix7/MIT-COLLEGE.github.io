@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+<!-- #BeginEditable "doctitle" -->
+<title>Untitled 0</title>
+<!-- #EndEditable -->
+<style type="text/css">
+.auto-style1 {
+	background-color: #808080;
+}
+.auto-style2 {
+	font-size: x-large;
+}
+.auto-style3 {
+	font-size: large;
+	background-color: #808080;
+}
+.auto-style4 {
+	font-size: large;
+	background-color: #000080;
+}
+.auto-style5 {
+	color: #C0C0C0;
+}
+.auto-style7 {
+	color: #C0C0C0;
+	background-color: #000080;
+}
+.auto-style8 {
+	text-align: left;
+}
+.auto-style9 {
+	color: #C0C0C0;
+	font-size: medium;
+	background-color: #000080;
+}
+.auto-style23 {
+	margin-left: 492px;
+	background-color: #800000;
+	color: #C0C0C0;
+}
+.auto-style24 {
+	margin-left: 529px;
+	background-color: #800000;
+	color: #C0C0C0;
+}
+</style>
+</head>
+
+<body style="background-color: #4F7C82">
+
+<!-- #BeginEditable "%20NBBNV%20" -->
+<p class="auto-style1">CONTACT US </p>
+<p class="auto-style1">EMAIL: mitcollege@gmail.com</p>
+<!-- #EndEditable -->
+<form action="--WEBBOT-SELF--" method="post" style="height: 409px; width: 738px">
+	<!--webbot bot="SaveResults" S-Email-Address="EMMYRAIDEN15@GMAIL.COM" S-Email-Format="TEXT/PRE" -->
+	<div class="auto-style8">
+		<input name="Hidden1" type="hidden" />
+		<input name="Hidden2" type="hidden" />
+		<input name="Hidden3" type="hidden" />
+		<input name="Hidden4" type="hidden" />
+		<input name="Hidden5" type="hidden" />
+		<input name="Hidden6" type="hidden" />
+		<input name="Hidden7" type="hidden" />
+		<input name="Hidden8" type="hidden" />
+		<input name="Hidden9" type="hidden" /><span class="auto-style3"><br />
+&nbsp;&nbsp;&nbsp; </span><span class="auto-style4"><span class="auto-style5">
+		NAME :</span> </span>
+		<input name="Text1" style="width: 610px" type="text" /><br />
+		<br />
+		<span class="auto-style2">&nbsp;&nbsp; <span class="auto-style7">EMAIL</span>:&nbsp;&nbsp;
+		<input name="Text2" style="width: 559px" type="text" /><br />
+		<br />
+&nbsp;&nbsp; <span class="auto-style7">MESSAGE</span>:&nbsp;
+		<input name="Text3" style="width: 538px; height: 59px" type="text" /><br />
+&nbsp; <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		<input class="auto-style9" name="SUBMIT" type="submit" value="submit" /><br />
+		</span></div>
+</form>
+
+      <h2 class="auto-style23" style="width: 984px">MIT COLLEGE K'LA UGANDA</h2>
+      <p class="auto-style24" style="width: 928px">AIM TO IMPROVE, NOT TO PROVE</p>
+    
+</body>
+
+</html>
